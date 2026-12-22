@@ -122,4 +122,4 @@ Basics von Git lernen, wie man Git verwendet und was man mit Git machen kann und
 4. den ganzen src ordner adden (git add src/*)
 5. git status (Man sieht die gerade geaddeten files)
 6. git commit -m (m für message) "Initial commit" (Commited Veränderungen)
-7. 
+7. Hallo

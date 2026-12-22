@@ -102,7 +102,11 @@ Basics von Git lernen, wie man Git verwendet und was man mit Git machen kann und
 2. Create Your First Repository
 
 ### Wichtige Git-Befehle:
-1. git init: Startet ein neues Git-Repository im Ordner um Versionisierung einzuschalten
+- git init: Startet ein neues Git-Repository im Ordner um Versionisierung einzuschalten
+- git add: Legt Änderungen in die Staging Area (Siehe Abbildung)
+- git commit: Speichert Veränderungen dauerhaft im Projektverlauf (mit -m "Text" eine Message dazu schreiben)
+- git status: Zeigt welche Dateien geändert wurden
+- git checkout: Wechselt auf einen anderen Branch oder früheren Stand
 
 #### 1. Codespace & Git in CLI
 1. Neuen Codespace erstellen (Mit button in Anleitung)
@@ -122,4 +126,9 @@ Basics von Git lernen, wie man Git verwendet und was man mit Git machen kann und
 4. den ganzen src ordner adden (git add src/*)
 5. git status (Man sieht die gerade geaddeten files)
 6. git commit -m (m für message) "Initial commit" (Commited Veränderungen)
-7. Hallo
+7. git status (Keine Files werden mehr gezeigt weil alle schon commited wurden)
+##### Work on a File using VSC
+8. In den obersten Ordner dann auf neue File erstellen (Papier mit + Symbol und diese File README.md nennen)
+9. File öffnen und den Text in der Vorgabe einfügen: Organize the falling blocks into the current debug pattern before the stack overflows!
+10. Auf das Zweig Symbol links drücken, eine Message von der Angabe einfügen (Start game documentation und commit
+11. Den Text der Angabe in die File einfügen und mit der vorgegebenen Message wieder commiten

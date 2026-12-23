@@ -47,6 +47,7 @@ Das Ziel ist es das wir (user) GitHub kennenlernen und lernen wie man die Basics
 - Commit: Speicherpunkt
 - Pull Request: Übernahme von Branch zu main
 
+### Done Message:
 ![Congratulation Message One](img/FirstDone.jpeg)
 
 ## Aufgabe 2: Communicate using Markdown
@@ -92,6 +93,7 @@ Man versteht wie Markdowns funktionieren und die Basics von Markdown verstehen (
 2. Titel und description schreiben
 3. Create Pull Request drücken und Branch löschen
 
+### Done Message:
 ![Congratulation Message Two](img/SecondDoneDone.jpeg)
 
 ## Aufgabe 3: Introduction to Git

@@ -50,6 +50,8 @@ Das Ziel ist es das wir (user) GitHub kennenlernen und lernen wie man die Basics
 --- Hier wird eine Congratulation Message hin kommen ---
 
 ## Aufgabe 2: Communicate using Markdown
+Link: https://github.com/David-Weber1/skills-communicate-using-markdown/
+
 Dokumentiert: David Weber, Führt aus: Raphael Molterer
 ### Ziel:
 
@@ -72,12 +74,12 @@ Man versteht wie Markdowns funktionieren und die Basics von Markdown verstehen (
 
 #### 2. Make a list
 1. day-1.md bearbeiten (öffnen und auf bearbeiten drücken)
-2. Unter der ersten h2 Überschrift eine Checkliste (- [] Text) erstellen
+2. Unter der ersten h2 Überschrift eine Checkliste (zB. - [ ] Check out the [github blog](https://github.blog/) for topic ideas.) erstellen
 3. Commiten
 
 #### 3. Add a code example
 1. day-1.md öffnen und bearbeiten
-2. unter der zweiten h2 den vorgegebenen Code einfügen ()
+2. unter der zweiten h2 den vorgegebenen Code einfügen (```bash ffmpeg -i input.mp4 -vf "negate,hue=h=180,eq=contrast=1.2:saturation=1.1" output.mp4```)
 3. Commiten
 
 #### 4. Add an Image

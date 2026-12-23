@@ -118,7 +118,7 @@ Basics von Git lernen, wie man Git verwendet und was man mit Git machen kann und
 3. Bei Show Preview sieht man dann die Website (es ist Tetris) und man kann es testen
 4. Im VSC Browser Fenster im Terminal: git --version eingeben (es ist Version 2.51.1)
 5. Im Terminal: git --help (Befehle zu git werden angezeigt)
-6. Im Terminal: git config --global user.name "David Weber" eingeben (Vorname Nachname) (Hat den Namen gesetzt)
+6. Im Terminal: git config --global user.name "David Weber" eingeben (Vorname Nachname) (Hat den Namen gesetzt, Davids Name weil wir es auf seinen Laptop gemacht haben)
 7. Im Terminal: git config --global user.email "d.weber@students.htl-leonding.ac.at" (Email) (Setzt die Email)
 8. Im Terminal: git config --global --list (Gibt alles aus was man davor gesetzt hat + aktueller Pfad)
 

@@ -94,7 +94,7 @@ Man versteht wie Markdowns funktionieren und die Basics von Markdown verstehen (
 3. Create Pull Request drücken und Branch löschen
 
 ### Done Message:
-![Congratulation Message Two](img/SecondDoneDone.jpeg)
+![Congratulation Message Two](img/SecondDone.jpeg)
 
 ## Aufgabe 3: Introduction to Git
 ### Ziel:
